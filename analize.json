@@ -1,0 +1,216 @@
+[
+  {
+    "_id": {
+      "$oid": "6b1f29bb0e8db208d56e0dfd"
+    },
+    "kljucne_besede": [
+      {
+        "beseda": "gasilski",
+        "ocena": 0.00888315270977691
+      },
+      {
+        "beseda": "enota",
+        "ocena": 0.00836061431508415
+      },
+      {
+        "beseda": "medvoda",
+        "ocena": 0.00836061431508415
+      },
+      {
+        "beseda": "pomagati",
+        "ocena": 0.006270460736313112
+      },
+      {
+        "beseda": "društvo",
+        "ocena": 0.005747922341620353
+      },
+      {
+        "beseda": "štab",
+        "ocena": 0.005747922341620353
+      },
+      {
+        "beseda": "vrata",
+        "ocena": 0.004702845552234834
+      },
+      {
+        "beseda": "gasilec",
+        "ocena": 0.004180307157542075
+      },
+      {
+        "beseda": "ločnica",
+        "ocena": 0.004180307157542075
+      },
+      {
+        "beseda": "oprema",
+        "ocena": 0.004180307157542075
+      }
+    ],
+    "metoda": "TF-IDF",
+    "teme": [
+      "poplave",
+      "reševanje in civilna zaščita"
+    ],
+    "video_id": "v01"
+  },
+  {
+    "_id": {
+      "$oid": "6b1f29bb0e8db208d56e0e00"
+    },
+    "kljucne_besede": [
+      {
+        "beseda": "projekt",
+        "ocena": 0.012545650326876838
+      },
+      {
+        "beseda": "obnova",
+        "ocena": 0.006272825163438419
+      },
+      {
+        "beseda": "strokoven",
+        "ocena": 0.006272825163438419
+      },
+      {
+        "beseda": "vprašanje",
+        "ocena": 0.006272825163438419
+      },
+      {
+        "beseda": "program",
+        "ocena": 0.0056455426470945775
+      },
+      {
+        "beseda": "savinja",
+        "ocena": 0.0056455426470945775
+      },
+      {
+        "beseda": "koroško",
+        "ocena": 0.005018260130750735
+      },
+      {
+        "beseda": "milijarda",
+        "ocena": 0.005018260130750735
+      },
+      {
+        "beseda": "narejen",
+        "ocena": 0.005018260130750735
+      },
+      {
+        "beseda": "rok",
+        "ocena": 0.005018260130750735
+      }
+    ],
+    "metoda": "TF-IDF",
+    "teme": [
+      "poplave",
+      "obnova po poplavah"
+    ],
+    "video_id": "v02"
+  },
+  {
+    "_id": {
+      "$oid": "6b1f29bb0e8db208d56e0dfe"
+    },
+    "kljucne_besede": [
+      {
+        "beseda": "kraški",
+        "ocena": 0.010285778441944778
+      },
+      {
+        "beseda": "polje",
+        "ocena": 0.009142914170617581
+      },
+      {
+        "beseda": "suša",
+        "ocena": 0.009142914170617581
+      },
+      {
+        "beseda": "planinski",
+        "ocena": 0.008000049899290382
+      },
+      {
+        "beseda": "sneg",
+        "ocena": 0.008000049899290382
+      },
+      {
+        "beseda": "scenarij",
+        "ocena": 0.006857185627963185
+      },
+      {
+        "beseda": "snežen",
+        "ocena": 0.006857185627963185
+      },
+      {
+        "beseda": "beležiti",
+        "ocena": 0.005714321356635987
+      },
+      {
+        "beseda": "ledenik",
+        "ocena": 0.005714321356635987
+      },
+      {
+        "beseda": "pojav",
+        "ocena": 0.005714321356635987
+      }
+    ],
+    "metoda": "TF-IDF",
+    "teme": [
+      "podnebne spremembe",
+      "suša",
+      "poplave"
+    ],
+    "video_id": "v03"
+  },
+  {
+    "_id": {
+      "$oid": "6b1f29bb0e8db208d56e0dff"
+    },
+    "kljucne_besede": [
+      {
+        "beseda": "okolje",
+        "ocena": 0.010078808970468471
+      },
+      {
+        "beseda": "snov",
+        "ocena": 0.010078808970468471
+      },
+      {
+        "beseda": "organizem",
+        "ocena": 0.0073300428876134326
+      },
+      {
+        "beseda": "ribica",
+        "ocena": 0.006413787526661755
+      },
+      {
+        "beseda": "jamski",
+        "ocena": 0.004581276804758396
+      },
+      {
+        "beseda": "vplivati",
+        "ocena": 0.004581276804758396
+      },
+      {
+        "beseda": "ljubljanica",
+        "ocena": 0.0036650214438067163
+      },
+      {
+        "beseda": "mutilec",
+        "ocena": 0.0036650214438067163
+      },
+      {
+        "beseda": "ustava",
+        "ocena": 0.0036650214438067163
+      },
+      {
+        "beseda": "vodovod",
+        "ocena": 0.0036650214438067163
+      }
+    ],
+    "metoda": "TF-IDF",
+    "teme": [
+      "voda",
+      "onesnaževanje okolja",
+      "jamsko življenje"
+    ],
+    "video_id": "v04"
+  }
+]

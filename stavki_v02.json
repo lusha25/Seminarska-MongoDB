@@ -1,0 +1,3066 @@
+[
+  {
+    "video_id": "v02",
+    "sentence_id": 1,
+    "besedilo": "Dobar večer.",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 2,
+    "besedilo": "Pred letom dni smo bili pretresani, saj nas je jutro, 4. augusta, zbudilo slabimi novicami o obsežnih poplavah.",
+    "stevilo_besed": 17,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 3,
+    "besedilo": "Padavine so v noči na 4. august zaile predvsem južno predgorje Julijskih Alp, Gorensko Koroško in Zgornjo Savinsko dolino.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "besedilo": "Glavnina padavin je padla v manj kot šestih urah.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "besedilo": "Ponekot je v 24. urah padlo več kot 200 mm dežja.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "besedilo": "Poplave so po podatkih na vladni strani prizadele več kot 17 tisoč kvadratnih metrov površin.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 7,
+    "besedilo": "Reseljenih je bilo 649 ljudi in porušenih skoraj 40 domov.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "besedilo": "Sprožilo se je okoli 10 tisoč zemljskih plazov.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 9,
+    "besedilo": "Pomoc Sloveniji je v prvih augustovskih tednih nudilo 11 držav.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "besedilo": "Na pomoc so priskočili ljudje, helikopteri in bagri.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "besedilo": "Šest držav je prispevalo 14 mostov pa tudi finančna pomoč.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 12,
+    "besedilo": "Spominjena dogodka je in spred leta dni je stranil Nec Furlan.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 13,
+    "besedilo": "Skrajno resne napovedi vremenoslovcev, hidrologov in pripadnikov civilne zaščite so se žal uresničile.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "besedilo": "V noči na 4. august so poplave zalile velik del države.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 15,
+    "besedilo": "Sledilo je reševanje ljudi in imetja.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 16,
+    "besedilo": "Prebivavci od prihmurja Koroške, Savinske in Gorenske so katastrofo podobno opisovali.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 17,
+    "besedilo": "Hiša je majala, bo je že samo ena soplica v domenju zgodnjega nadstopja.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 18,
+    "besedilo": "Samo je 200 metrov naprej odneslo cesto, reka si je najdila drugo pot.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 19,
+    "besedilo": "Prišli so, pa so rekli, da se nam maknemo, ker grozi, da bo šlo čez nasip.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "besedilo": "Tako da so nas prepiljali sen.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 21,
+    "besedilo": "Smi se spakirali nojne stvari, pa smo šli.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 22,
+    "besedilo": "Narasla je Sava, Drava, Mura, Sora, njihovi pritoki, hudourniki.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "besedilo": "Sprožilo se je kar deset tisot zemljskih plazov.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 24,
+    "besedilo": "Največ doslej ob enkratnem vremenskem dogodku.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 25,
+    "besedilo": "Podiljana voda je poškodovala skoraj 9 tisot stanovanskih stavb.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 26,
+    "besedilo": "Nekatere so celo zgrmele ustruge.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "besedilo": "Nas je neslo, se pravi, mene, ženo, ščiro.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 28,
+    "besedilo": "Ne vemo, kamo to naredi.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 29,
+    "besedilo": "Podaril, zoniral, vse vite, to je vse čisto.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 30,
+    "besedilo": "Prijde sosed hitro peštek, že je začela pokat gor.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 31,
+    "besedilo": "Hvala bojga smo še lahko čez vnešljenu, čez most.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 32,
+    "besedilo": "A gor na travu nekak.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 33,
+    "besedilo": "Ta zadnja sekundi je bilo to.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "besedilo": "Strašno je bilo.",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 35,
+    "besedilo": "Strašno.",
+    "stevilo_besed": 1,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 36,
+    "besedilo": "Znova so pokazali pogum gasilci, policisti, reševalci, vojaki, pripadniki civilne zaščite, tudi ko so bila ogrožena njihova življenja.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 37,
+    "besedilo": "Pričvali smo v Dojenčku, starih vseb, po metru, po gluboki vodi.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 38,
+    "besedilo": "Groza, res groza.",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 39,
+    "besedilo": "Trenutek, ki te dejansko spremenive, tisto, kar ne premišljuješ prenaprej, oziroma delaš po tistem, kar je najboljše za svoje bližnje, za svoje okolico, za svoje vas, za svoje sodržavljane, stofaščane.",
+    "stevilo_besed": 30,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "besedilo": "Prav s temi željami se je nekaj dni po katastrofi na tisoče prostovolcev odpravilo na najbolj prizadeta območja, da bi sodržavljanom pomagali pri odpravljanju posledic poplav.",
+    "stevilo_besed": 26,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "besedilo": "Ko imate polne vreče, prneste tukaj sem za ulico, pa vte videli, ko so kosovne odpadke že zloženi.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 42,
+    "besedilo": "Zato poziv tudi odločevalcem, domačim in evropskim.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "besedilo": "Tega so si želeli tudi ljudje na drugih koncih Slovenije, ki so jih prizadele obilne padovine.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "besedilo": "Ujma je zavedno zaznamovala številna življenja, ponekot je spremenila pokrajino in povzročila ogromno škodo.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 45,
+    "besedilo": "Na državnih cestah je bilo škode za dobrih 84 milijonov evrov, za več kot milijardo na vodotokih, za dobre pol milijarde evrov na stavbah.",
+    "stevilo_besed": 23,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 46,
+    "besedilo": "Po škodovanih je bilo nekaj več kot 13 tisoč stavb, od tega slabih 9 tisoč stanovan in hiš.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 47,
+    "besedilo": "Izjemno hodo je bilo na Savinskem in Koroškem, na terenu je bila Barbara Štor.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "besedilo": "Pregovorno zelena Savinska dolina se je v noči z 3. na 4. avgust lani obarvala v Orjavo.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "besedilo": "Savinja je pokazala razdiralno moč, uničene hiše, poškodovane ceste in mostovi, plazovi, naplavine.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 50,
+    "besedilo": "Sanacija poteka, a do popolnega ukrevanja bo preteklo še veliko vode.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 51,
+    "besedilo": "Peljemo se skozi prizadete kraje.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "besedilo": "V mozirju Denimo so prostovolci na Dan solidarnosti med drugim čistili športne površine ob Gaju.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "besedilo": "Danes je okolica urejena.",
+    "stevilo_besed": 4,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 54,
+    "besedilo": "Še vedno poteka sanacija na brežine.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 55,
+    "besedilo": "Ujma je povsem razdajala tudi kamp na rečici ob Savinji.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "besedilo": "Ujete turiste so reševali celo s helikopterjem.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "besedilo": "V teh dneh gosti znova, odmakneni od vsakodnevnega vrveža, lahko uživajo v miru in neokladnjeni naravi.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 58,
+    "besedilo": "Savinja je odnesla tudi glavno cesto malo naprej od Ljubnega.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "besedilo": "Takrat smo se do Luč prebijali po stranskih poteh, mimo številnih podorov in prek poškodovanih mostov.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 60,
+    "besedilo": "Cesta je danes obnovljena.",
+    "stevilo_besed": 4,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 61,
+    "besedilo": "Župan Ljubnega poveda je bilo veliko že narejenega, a da so številni izzili še pred njimi, pri tem pa izpostavi.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 62,
+    "besedilo": "Mi smo vložili veliko število projektov v recenzije, se pravi v pregled teh projektov.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "besedilo": "To enostavno traja predolgo.",
+    "stevilo_besed": 4,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 64,
+    "besedilo": "Podobno ugotavlja tudi županja Črne na Koroškem.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 65,
+    "besedilo": "Ta je bila pred enim letom odrezana od sveta.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 66,
+    "besedilo": "V Mnovič so jo močni nalivi prizadeli pred dobrim tednom.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 67,
+    "besedilo": "Postopoma kraj dobivajo nazaj svojo podobo, so pa številni kritični odseki cest še nedokončani.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 68,
+    "besedilo": "Ponekod pravzaprav ceste ni, ali pa smo zdaj v fazi, ko moramo upravljati ceste za to, da bodo ljudje imeli normalne dostope. tako da, če bi bil denar tukaj pri nas, ne vidim nobene ujere, da ne bi dela v čim krajšem možnem času upravili.",
+    "stevilo_besed": 45,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "besedilo": "Skupno je lanska ujma povzročila za skoraj 3 milijarde evrov škode.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "besedilo": "Za pomoč in sanacijo pa je država po zadnjih podatkih doslej namenila 805 milijonov evrov.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 71,
+    "besedilo": "V studiju pozdravljamo ministra za naravne vire in prostorijo Žeta Novaka in Boštjana Šefica, vodijo vladne službe za obnova po poplavah.",
+    "stevilo_besed": 21,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "besedilo": "Kasneje se nam bo pridružil tudi hidrolog Rok Fazerinc.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 73,
+    "besedilo": "Lebo pozdravljeni.",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 74,
+    "besedilo": "Pozdravljeni.",
+    "stevilo_besed": 1,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 75,
+    "besedilo": "Gospod Šefic, najprej nekaj besed o škodi.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 76,
+    "besedilo": "O kakšnih številkah lahko govorimo, kako je potekalo ocenjevanje škode?",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 77,
+    "besedilo": "Celotna ocenjena škoda je bila pri tej naravni neseči malenkost manj kot 3 milijarde.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 78,
+    "besedilo": "To ocenjevanje je potekalo relativno dolgo.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 79,
+    "besedilo": "Glede na to, da je območje, na katerem je bilo potrebno ocenjevati, to škodo je izjemno veliko, obsežno.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 80,
+    "besedilo": "Tudi ogromno objekt je bilo poškodovanjih, tako zasebnih, fizičnih vseb, pa seveda tudi infrastruktura, tako občinska kot seveda državna in tako naprej.",
+    "stevilo_besed": 22,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 81,
+    "besedilo": "Tako da to je bil en izjemno obsežen, bom nekaj, naloga, ki je bila seveda pomembna, zato da so lahko vse ostale aktivnosti kasneje potem stekle tako kot je treba.",
+    "stevilo_besed": 29,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 82,
+    "besedilo": "Mi vogotavljamo, da seveda nekatere nadgradnje tega sistema bodo v naslednjem obdobju potrebne in v zvezi s tem že določene aktivnosti potekajo.",
+    "stevilo_besed": 22,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 83,
+    "besedilo": "Kaj je bilo do sedaj narejenega?",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 84,
+    "besedilo": "Gospod minister, kje smo danes?",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 85,
+    "besedilo": "Najbolj pomembno je bilo to, da so praktično tako je za temi aktivnostmi civilne zaščite in tehničnih služb različnih, ki so upravili zvrstno to delo na začetku, se pristopilo k izvedbi izrednih ukrepov na vodotokih.",
+    "stevilo_besed": 35,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 86,
+    "besedilo": "Bilo je namreč potrebno urediti preko 850 kilometrov vodotokov in to smo uspešno zaključili do konca junija.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 87,
+    "besedilo": "V celoti za celo državo zaključeni vodotoki z izrednimi razmerami, to pomeni prevodnost in ponovna pretočnost.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 88,
+    "besedilo": "Tudi na drugih področjih, da cestah in ostalih zadevah so kolegi, ki so drugi ministri upravili svoje delo.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 89,
+    "besedilo": "To, kar nam pa zdaj sledi, sledi pa sanacija.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 90,
+    "besedilo": "Prava sanacija, ki bo trajno reševala stvari, je pa zdaj na vrsti.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 91,
+    "besedilo": "Torej, sedaj se je začela ta petletna sanacija, petletni rok.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 92,
+    "besedilo": "Kaj obsega?",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 93,
+    "besedilo": "Koliko je vredna?",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 94,
+    "besedilo": "Zdaj najprej tako.",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 95,
+    "besedilo": "Občine in ostalih so dobili predplačila, občine okroko 218 milijonov.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 96,
+    "besedilo": "Do sedaj so porabili četrtino tega denarja.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 97,
+    "besedilo": "Torej, prej bi rekel, da je obseg sredstev za občine dovoljšen, že zdaj.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 98,
+    "besedilo": "In da je glavni problem osko grlo pri načrtovalcih, projektantih in se vrda ostalih.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 99,
+    "besedilo": "V tem bo bo še naprej, pa kaj dejansko obsega pa petletni sanacijski program?",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 100,
+    "besedilo": "Je samo z našega področja.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 101,
+    "besedilo": "Področja, ki ga pokrivamo, to je voda, uredne voda, potem občinske infrastrukture, vse fizične osebe in pravne osebe.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 102,
+    "besedilo": "Z naša skupaj 2,3 milijarde.",
+    "stevilo_besed": 4,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 103,
+    "besedilo": "Razdeljenje v petletno obdobje iz večjih razlogov.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 104,
+    "besedilo": "Za vode gre približno milijardo 300, milijardo gre za občinske in druge, bom nekaj, kot te potrebe, ki sem jih razložil.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 105,
+    "besedilo": "V letoštem letu 360 milijonov skupaj, od tega dobrih 170 milijonov za vode.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 106,
+    "besedilo": "Ključno v tem programih je naslednje, da v letoštem letu računaj bo dobe občine postorile nekaj več stvari na svoji infrastrukturi, kjer je bila poškodovana, da se bojo začele tudi prve nadomestne gradne, nadomestitvene gradne, ki jih upravljajo kolegi v službi vlade za obnovo.",
+    "stevilo_besed": 44,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 107,
+    "besedilo": "In drugič, da bomo prvi del vodotokov lahko urejeli že v letoštem letu, v trajnem smislu.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 108,
+    "besedilo": "Ostalo pa dokumentacija, ki stedi na daljnih števi do pet let.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 109,
+    "besedilo": "Malo če se ostavimo še pri pomočeh.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 110,
+    "besedilo": "Gospod Šefic, država je do zdaj izplačala že skoraj 35 milijonov evrov neposredne pomoči ljudem, ki so imeli poškodovane stanovanske objekte.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 111,
+    "besedilo": "Dobrih 57 milijonov je bilo izredne socialne pomoči.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 112,
+    "besedilo": "Koliko pomoči si ljudje pri zadeti lahko zdaj še obetajo?",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 113,
+    "besedilo": "Kako jim boste še pomagali?",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 114,
+    "besedilo": "Dobri.",
+    "stevilo_besed": 1,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 115,
+    "besedilo": "Ta trenutek je, bom rekel, večina teh okrepov, bi rekel, nekako na izteku.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 116,
+    "besedilo": "Nekateri sicer so še možni, vendar v nekoliko drugačni obliki.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 117,
+    "besedilo": "Mi zdaj se gledamo predvsem zelo individualno.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 118,
+    "besedilo": "Tiste, bom rekel, izpostavljene probleme.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 119,
+    "besedilo": "Tam, kjer dejansko bo potrebno še, bom rekel, podpirati družine, bodi se ali pa posameznike.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 120,
+    "besedilo": "In zato, kot sem rekel, smo se odločili, da bomo individualno vsak primer pogledali.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 121,
+    "besedilo": "In seveda na podlagi tega tudi poiskali najboljše rešitve in pomoč prav za posamezne družine.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 122,
+    "besedilo": "Ravno danes je ena od gospa, ki je tudi še v nekim, bom rekel, težkem položaju opisala.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 123,
+    "besedilo": "Smo se dogovorili, kaj vse je treba preveriti, zato da mi bomo lahko poiskali optimalno rešitev.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 124,
+    "besedilo": "Skratka, nišče ne bo vstal sam, ne glede na to, da te interventni ukrepi se iztekajo in lahko vedno računajo na nas.",
+    "stevilo_besed": 22,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 125,
+    "besedilo": "Potekajo, če lahko sam še to informacijo, potekajo tudi že končni obračuni.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 126,
+    "besedilo": "Prej so bile dane predplačila in to, kot je kolega povedal, so zdaj zaključujejo.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 127,
+    "besedilo": "Med tem, ko zdaj so povsi pozvani, da do maksimalne višine, ki je določena za zakonom, lahko zaprosijo za preostanek.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 128,
+    "besedilo": "Avgustovska ujma pred letom dni se je silovito razmesnila tudi na Kamniškem, v Škofilovki, Poljanske dolini in tudi drugod po Gorenjskem.",
+    "stevilo_besed": 21,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 129,
+    "besedilo": "V letu dni so na uničeni infrastrukturi, plazovih in vodotokih opravili že predvsej del sanacija na številnih deloviščih, pa še naprej intenzivno poteka.",
+    "stevilo_besed": 23,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 130,
+    "besedilo": "Darja Zupan je zdaj z nami.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 131,
+    "besedilo": "Darja, na kaj v letu dni po poplavah še posebej upozarjajo v prezadetih občinah?",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 132,
+    "besedilo": "Dobar večer.",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 133,
+    "besedilo": "Ja, najbolj od vsega si v občinah Škofja Loka, Gorenjava, Spoljane, Tržič in Radovljica želijo hitrejšega napredka pri urajanju vodotokov.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 134,
+    "besedilo": "To je seveda področje, ki ni v pristojnosti občin, zato si resnično želijo hitrejšega odziva.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 135,
+    "besedilo": "Pričakujejo jo bistveno več zadrževalnikov in očiščenih struk.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 136,
+    "besedilo": "V Tržiču so denimo kritični tudi nad potekom same sanacije.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 137,
+    "besedilo": "Pristojnim so že pred nekaj meseci predložili sanacijski program. prioritete in projekte.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 138,
+    "besedilo": "Pred kratkim pa so prejeli dopis, da je treba za vsak projekt znova poslati dokumentacijo.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 139,
+    "besedilo": "Veliko dela ostaja tudi pri sanaciji zemljskih plazov in obnovi mostov v vseh gorenjskih občinah.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 140,
+    "besedilo": "Nekatere župane skrbi tudi finančna vzdržnost izvedbe sanacije.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 141,
+    "besedilo": "V Škofi Loki so naprimer porabili avans države v višini 40 odstotkov ocenjene škode, prav tako proračunska sredstva občine in donacije.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 142,
+    "besedilo": "Izpeljati pa bodo morali še predvsej finančno zahtevnih projektov, ki jih bo občina zmogla, če bo država uresničila napovedi in zagotovila sredstva tudi za preostalih 60 odstotkov ocenjene škode.",
+    "stevilo_besed": 28,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 143,
+    "besedilo": "No na Kamniškem pa jih najbolj skrbi, ker še vedno niso urejene številne ceste in vodotoki, niso narejeni trajni načrti za zajezitev, zato ob vsake močnejšem drževju ljudje še vedno trepetajo, ali se ne bo ponovila grozota izpred leta dni.",
+    "stevilo_besed": 40,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 144,
+    "besedilo": "Toliko.",
+    "stevilo_besed": 1,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 145,
+    "besedilo": "No, leto dni pa ujmi pospešeno sanirajo plazove ceste in drugo infrastrukturo tudi občine na Koroškem in Celskem.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 146,
+    "besedilo": "Mnogi prebivalci še odpravljajo posledice po plav in so ob vsaki slabši vremenski napovedi zelo zaskrbljeni.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 147,
+    "besedilo": "Novinarka Saša Kisovec je v Savinski dolini.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 148,
+    "besedilo": "Saša, kako torej obnovo ocenjujejo tam in na Koroškem?",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 149,
+    "besedilo": "Dobrečerja.",
+    "stevilo_besed": 1,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 150,
+    "besedilo": "Leto dni po ujmi občine na Koroškem in Savinskem pospešeno sanirajo plazove ceste in tudi vso drugo infrastrukturo, a številni prebivalci, ki še vedno odpravljajo posledice po plav ob vsakem, da živ zaskrbljeno zrejo v nebo in so pravzaprav zelo zaskrbljeni.",
+    "stevilo_besed": 41,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 151,
+    "besedilo": "Živijo v strahu.",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 152,
+    "besedilo": "No, tudi tu si vsi želijo pohitritve in pospešitve birokratskih postopkov.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 153,
+    "besedilo": "Na Koroškem oziroma občini Črna na Koroškem imajo trenutno odprtih okoli 20 senacijskih projektov, ki pa se po mnenju županje zaradi birokratskih ovir prepočasi izvajajo.",
+    "stevilo_besed": 24,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 154,
+    "besedilo": "Trenutno je v Slovenjegraški občini v fazi izvedbe okrog 30 projektov, 50 še čaka projektno dokumentacijo.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 155,
+    "besedilo": "Na to opozarjajo tudi na prevaljah, kjer želijo komunalno opremiti zemlišča za vse tiste, ki so v ujmi ostali brez svojih domov.",
+    "stevilo_besed": 22,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 156,
+    "besedilo": "No, na Koroškem je bila izjemno prizadeta tudi cestna infrastruktura, zato se glasno sprašujejo, dokdaj bodo še vozili po nadomestnih mostovih in kdaj se bodo dela začela izvajati hitreje.",
+    "stevilo_besed": 29,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 157,
+    "besedilo": "No, med najbolj prizadetimi v lanski ujmi pa so bile tudi občine vzgorni in spodni Savinski dolini.",
+    "stevilo_besed": 17,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 158,
+    "besedilo": "Škoda na infrastrukturi in stanovanskih in gospodarskih objektih je skupno znašala 837 milijonov evrov.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 159,
+    "besedilo": "Potrebni so tudi obsežni sanacijski ukrepi, nekateri prebivalci pa bodo morali svoje domove zavedno zapustiti.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 160,
+    "besedilo": "Na Savinskem se vrstijo tudi vprašanja oziroma pozivi za hitrejšo in učinkovitejšo izvedbo sanacijskih del in proti poplavnih ukrepov in pri pripravi teh in pa sprejmanju zakonodaje pa bi želeli, da bi bolj upoštevali sistemske pripombe, ki so bile ustrezno argumentiranje in tudi strokovne, ter so izhajale iz prakse.",
+    "stevilo_besed": 49,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 161,
+    "besedilo": "No, vsekakor pa še vedno ostaje odprto tudi pereče vprašanje o selitvah na domestnih gradnjah in o škodninah.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 162,
+    "besedilo": "Toliko.",
+    "stevilo_besed": 1,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 163,
+    "besedilo": "Hvala lepa.",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 164,
+    "besedilo": "Torej, kar nekaj konkretnih vprašanj.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 165,
+    "besedilo": "Skratka, hitrejše vredenje infrastrukture, vodotokov, predvsem vodotokov.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 166,
+    "besedilo": "Kje smo trenutno in kaj boste naredili, da bi dela res potekala hitreje?",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 167,
+    "besedilo": "Neki proteslovi smo slišali v tem sporočilu.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 168,
+    "besedilo": "Najprej slišali smo, pa tudi že v Bobniku prej, da je bilo škode več, zato, ker ni bilo zdržavanja vodotokov 30 let nazaj, da naredi še v drugam.",
+    "stevilo_besed": 27,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 169,
+    "besedilo": "Res je.",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 170,
+    "besedilo": "Nadalje slišali smo, da so birokratske ovire, zato, ker morajo projektirati projektanti, z po naročilo občin za svoje infrastrukturo.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 171,
+    "besedilo": "Seveda jo morajo, ker če bi delali na pamet, potem bi naredili podobne napake, ki so jih morda...",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 172,
+    "besedilo": "Gospod minister, ampak delamo pa počasi.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 173,
+    "besedilo": "Zdaj pa, naročilo, ki jih dajo občine, sveda posameznikom in projektantom, morajo biti upravljene, kvalitetno in dobro in tako bi tudi lahko dobili kljukce na posamezne v Bobniku projekte.",
+    "stevilo_besed": 29,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 174,
+    "besedilo": "Konkretno v sami Črnina Koroške, od desetih projektov, ki so li ponujene, en pozitivan, osem so dobili dopolnitev, ampak ne birokratski, ampak zato, ker ni bil vsebinsko dobro upravljeni.",
+    "stevilo_besed": 26,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 175,
+    "besedilo": "Pogledajte, konkretno vprašanje, kar se tiče pristojnosti vodotokov.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 176,
+    "besedilo": "Kar se tiče pa vodotokov?",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 177,
+    "besedilo": "Pa dajmo povedal zdaj dve stvari.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 178,
+    "besedilo": "Jaz sa nekaj izredni ukrepi so bili zaključeni.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 179,
+    "besedilo": "V celoti, brez izjeme.",
+    "stevilo_besed": 4,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 180,
+    "besedilo": "In ni nobenega zamude, niti nekakšnega dela.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 181,
+    "besedilo": "V juniju zaključeni.",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 182,
+    "besedilo": "To, kar se pa zdaj dela, se pa na novo načrtuje v novom razmisleku podnebnih sprememb, ki so tukaj.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 183,
+    "besedilo": "Saj ni več take situacije, ki je bila predtem.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 184,
+    "besedilo": "Mi moramo živeti s timi podnebnih spremembami in svega nas bo strah še dolgo.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 185,
+    "besedilo": "A vendar le, s temi ukrepi bomo lahko marsike in bom nekaj izboljšali.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 186,
+    "besedilo": "Boremo tudi na samoravni način projektirati.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 187,
+    "besedilo": "O tem bomo še govorili.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 188,
+    "besedilo": "In dokaj ne bodo dokumentacije, bomo nekaj kvalitetne, seveda ni možno.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 189,
+    "besedilo": "Apak za letos je na vodotokih, tako, ko smo vsemi župani se dogovorili, je nas prijeti letošnji program.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 190,
+    "besedilo": "Tako bom rekel sanacijski in vejo na tančno, kaj se bo naredilo.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 191,
+    "besedilo": "In vejo tudi za vzražovalna dela.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 192,
+    "besedilo": "In te se bodo letos zvršili v višini 110 milijonov na sanacijskem delu.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 193,
+    "besedilo": "In v višini približno 40 milijonov in nekaj čez, da v zražovalnih delih ter še novi projekti za odpornost na podnebne spremljene, ki so se žele priteklosti.",
+    "stevilo_besed": 26,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 194,
+    "besedilo": "Torej okrog 180, 170, 180 milijonov evrov.",
+    "stevilo_besed": 4,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 195,
+    "besedilo": "In to je program, ki je bil sklejen.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 196,
+    "besedilo": "Ne more biti, pa samo v enem kraju se je narejeno.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 197,
+    "besedilo": "Zato se je ta program dela za letos.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 198,
+    "besedilo": "Za naslednjih pet let pa še enkrat je tudi spisek narejen, prijavljen v ID in se dela po tem programu.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 199,
+    "besedilo": "Ne da se preskakovati preko nekaterih stvari, čeprav vem, da bi za tiste, ki so pri zadeti, pa seveda želeli, da bi bilo prej.",
+    "stevilo_besed": 24,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 200,
+    "besedilo": "In upam, da so razumeli tudi te prijotete.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 201,
+    "besedilo": "Recimo v Savinski dolini sačasnih ukrepi ne veljajo več.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 202,
+    "besedilo": "Mi moramo priti do trajnih rešitev, kjer so zadaj, bom neko tudi zadržavalniki, kjer so posamezni objekti, kjer so tudi ostale zadeve, tako, da smo pripravljeni na to vrstne bom neko zadeve. pa vremite mi še kje druge.",
+    "stevilo_besed": 38,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 203,
+    "besedilo": "Tako da je moja trdito, jaz sem zelo zadovoljen do tega, kar je bilo na vodotokih do junija končano.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 204,
+    "besedilo": "Seveda, imamo pa zdaj eno veliko odgovornosti in skrb, da bomo naredili take ukrepe, da bodo ljudje bolj varni v tem delu.",
+    "stevilo_besed": 21,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 205,
+    "besedilo": "Seveda, nikoli pa ne bo dovolj varnosti, tako da nekaj skrbi bo vedno.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 206,
+    "besedilo": "A boste vi ta sistem koncesionarjev, ki je bil do zdaj in v 30-ih letih se ni izkazal za dobrega.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 207,
+    "besedilo": "Kaj spremenili?",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 208,
+    "besedilo": "Gledajte, mi smo se dogovorili za tri stvari.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 209,
+    "besedilo": "Najprej ugotovili smo, a pa že, sedaj smo v zakrodaji popravili to, da občine sodelujejo z koncesionarji in z državo na tem mestu.",
+    "stevilo_besed": 23,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 210,
+    "besedilo": "To je že spremenjeno in to poteka.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 211,
+    "besedilo": "Tudi jaz se osebno najmanj dvakrat, trikrat leto vsemi občinami dobim po regijah, da to funkcionira.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 212,
+    "besedilo": "To, kar imamo pa letos dogovoreno, pa je, da bomo naredili do konca leta analizo tega delovanja, mi imamo dva problema namreč.",
+    "stevilo_besed": 21,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 213,
+    "besedilo": "Sedajni sistem ni bil nikoli dograjen.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 214,
+    "besedilo": "Direkcija je bila podhranjena, ni sposobna v takem obsegu delati.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 215,
+    "besedilo": "Ravno tako, ko koncesionarji so praktično mogli popeteriti svojo obseg dela.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 216,
+    "besedilo": "Mi smo včasih delali z 200 ljudmi na vodah ali še manj.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 217,
+    "besedilo": "Danes smo jih spravili v tem ključnem delu. tisoč strojev v struge, 1500 delovcev na dan.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 218,
+    "besedilo": "Si predstavljate ta popeteren obseg dela.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 219,
+    "besedilo": "Jaz mislim, da je tudi to maksimalno obseg, ki ga operativa Sloveniji izmore na tem delu.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 220,
+    "besedilo": "Seveda, postavili bomo pa še alternativno predlog in rešitev ali se ponovno vvaja nazaj podjetje, podobno kot je bil Puh in bomo te alternative povedali, kaj pomeni ena rešitev ali ta dograjen sistem s koncesonarji, z sveda participacijo lokalne skupnosti ali ta nov sistem.",
+    "stevilo_besed": 43,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 221,
+    "besedilo": "Tega bomo predlagali v prihodnjem letu za diskusijo in tudi potem odločili se.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 222,
+    "besedilo": "Najmeč koncesionarjim poteče večinoma v začetku leta 26 koncesionarske pogodbe.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 223,
+    "besedilo": "Zato je leto 25 pravo leto za dogoditi se kako naprej za sistemom.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 224,
+    "besedilo": "Pri pompe občin boste upoštevali?",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 225,
+    "besedilo": "Jaz mislim, da imamo zdaj že kar dobro spostavljen dialog z občinami, kar je bilo ključno.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 226,
+    "besedilo": "Vsi skupaj smo že prej omenili, da ta dialog je bil verjetno v začetku malo skromen, ampak zdaj pa intenzivan in jaz sem več na terenu kot pa v pisarni.",
+    "stevilo_besed": 30,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 227,
+    "besedilo": "Zato tudi imamo rezultate, no, bomo nekaj na tem delu.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 228,
+    "besedilo": "In gre za to, da so ti predlogi lokalne skupnosti bili zredno pomembni, zredno pomembni.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 229,
+    "besedilo": "Namreč tudi povedali so z lastnimi izkušnjami, kje so večji problemi, kot bih sicer sistemsko dali.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 230,
+    "besedilo": "In ta kombinacija sistemskih ukrepov in pa lokalne skupnosti je pravi rezultat.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 231,
+    "besedilo": "Gospod Čefic, velik del projektov je zahtevnih in dragih, a ne?",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 232,
+    "besedilo": "Slišali smo tudi, da jih bodo občje zmoglele, če bo državo resničila napovedi in zagotovila sredstva.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 233,
+    "besedilo": "Sudi za preostali 60 odstotkov cenine škode.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 234,
+    "besedilo": "Bo to šlo?",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 235,
+    "besedilo": "Že minister je povedal, program odprave posledic. te naravne naseče je bil v mesecu maja spred.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 236,
+    "besedilo": "V njem so tudi seveda navedeni vsi projekti občinski, tudi financiranje, uvrednotenje in tako naprej.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 237,
+    "besedilo": "Tako da jaz moram reči, da v tokrat in ob tej naseče pravzaprav prvič, kar se jaz spomnim tudi zanazaj, da ni problem financiranje.",
+    "stevilo_besed": 24,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 238,
+    "besedilo": "Problem je in seveda bistvo vsega je, da seveda pripravimo vsi skupaj, na državnem nivoju in na občinskem nivoju dobre projekte, kredibilne projekte za to, da bomo gradili za naprej.",
+    "stevilo_besed": 30,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 239,
+    "besedilo": "To, kar delamo danes, tudi mostove, ceste, občinske ceste in tako naprej, delamo za naslednja desetletja.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 240,
+    "besedilo": "Se pravi, morajo biti narejeni tako, da bojo odporni tudi na bodoče atveganja.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 241,
+    "besedilo": "In seveda to je treba dobro projektirati.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 242,
+    "besedilo": "Če je dobro projektirano, tudi ni problem potem z recenzijami, ki so danes, bom rekel, nek hit ali pa vir vsega, vseh problemov, pa temu ni tako.",
+    "stevilo_besed": 27,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 243,
+    "besedilo": "Seveda, kot je že ministr rekel, treba imeti dober projekt, treba biti odzivan tudi z strani projektantov, ko dobijo nekatere pripombe, več kot pol od 650 projektov, pri čemer imajo posamezni projekti še noter ločene sklope.",
+    "stevilo_besed": 35,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 244,
+    "besedilo": "Teh je pa vsega skup preko tisoč.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 245,
+    "besedilo": "Seveda je 50% od tega je narejeno.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 246,
+    "besedilo": "Je pa res, da je manjši del tistih, s katerim je državno tehnična pisarna uskladila vse bistvene elemente teh projektov.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 247,
+    "besedilo": "Zato, ker so bili nekateri neodzivni, ali pa premalo odzivni in zato tudi sprejemamo zdaj nekatere ukrepe, tudi kar se tiče tega pristopa.",
+    "stevilo_besed": 23,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 248,
+    "besedilo": "In to je seveda pomembno.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 249,
+    "besedilo": "Tehnična pisarna, veliko krat se je izkazalo, da je nekakšno osko grlo.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 250,
+    "besedilo": "V časih je seveda ni vse idealno, tudi pri državno tehnični pisarni, bom rekel, odpravljamo posameze pomankljivosti tako kot v celem sistemu.",
+    "stevilo_besed": 22,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 251,
+    "besedilo": "Noben sistem ni popoln.",
+    "stevilo_besed": 4,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 252,
+    "besedilo": "Je pa v časih tudi kakšen izgovor na račun državne tehnične pisarne.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 253,
+    "besedilo": "Mi smo temeljito pogledali, tudi sami in kolegi iz pisarne smo bili pri Županih, se je zelo konkretno pogovarjali.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 254,
+    "besedilo": "Na nekaterih področjih je tudi zelo dober premik narjen, kar vendar le kaže, če na obe stranih nekaj naredimo, je potem rezultat boljši, ali pa dober.",
+    "stevilo_besed": 26,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 255,
+    "besedilo": "Lahko, gospod minister, prej sta rekli, da ni birokracija sama kot taka. ta problem, ampak na kratko...",
+    "stevilo_besed": 17,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 256,
+    "besedilo": "Ja, bom razložil dve sparih na še eno prejšto vprašanje bi dal.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 257,
+    "besedilo": "218 milijona so dobile občine za odpravo kot predplačila za svoje delo.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 258,
+    "besedilo": "Rekl sem, da se go dozaj porabile samo četrtino.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 259,
+    "besedilo": "50 milijonov.",
+    "stevilo_besed": 1,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 260,
+    "besedilo": "Zakaj?",
+    "stevilo_besed": 1,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 261,
+    "besedilo": "Zato, ker niso utegnile sprojektirati in uredit, pripraviti svoje projekte.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 262,
+    "besedilo": "Nekatere občine so zelo intenzivne in so praktično predplačila, že porabila.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 263,
+    "besedilo": "In te štarte jo že za končno plačila.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 264,
+    "besedilo": "Dodatnih 380 milijonov, jih pa čaka v letošnjem letu, prihodnem letu, takrat, ko bo lahko vsaka ob obliku projekt pripravljen.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 265,
+    "besedilo": "Tukaj sveda moramo pomagati občinam, tiste, ki so malo skromne v svojih kapacitetah.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 266,
+    "besedilo": "Se pa vsi župani zelo trudijo pri tem.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 267,
+    "besedilo": "Možda malo neveščijo nekateri, ampak nekateri pa izvrstno.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 268,
+    "besedilo": "Zdaj še drugi del, kar se pa voda tiče, je pa še enkrat ta povečava kapacitet krat pet v teku.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 269,
+    "besedilo": "Tako da mislim, da je v polnem delu.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 270,
+    "besedilo": "Lahko bi bilo pa, se vera, marsika teda stvar boljša, ampak mislim, da smo tle ugotovili, da nekatere bom neko te stranske poti ali pa bom neko kratke poti, bi bilo veljalo bom neko zaključiti bolje.",
+    "stevilo_besed": 36,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 271,
+    "besedilo": "Tako, no, mi pa zdaj pogledamo naprej.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 272,
+    "besedilo": "Januarja je bil objavljen seznan objektov, ki jih bo treba porušiti ali prestaviti.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 273,
+    "besedilo": "Po temeljitem pregledu je stroka navrač ugotovila do teh objektih.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 274,
+    "besedilo": "S preventivnimi ukrepi ni mogoče zagotoviti varnosti za ljudi in njihovo premoženje.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 275,
+    "besedilo": "Na seznamu se je tako znašlo 343 objektov, največ skoraj 160 občini Brasloče z levega in desnega brega Savinje v naselju Letuž.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 276,
+    "besedilo": "No, in prav tam zdaj pozdravljamo krajanko Sandro Bera.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 277,
+    "besedilo": "Gospa Sandra, vi ste med tistimi, ki nas protujejo seliti iz vašega levega brega Savinje.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 278,
+    "besedilo": "Zakaj?",
+    "stevilo_besed": 1,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 279,
+    "besedilo": "Lepo srav studio.",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 280,
+    "besedilo": "Ja, tako je.",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 281,
+    "besedilo": "Strokovna poročila in osnutek sklepa vlade temelijo na povšalnih in arbitrarnostnih ugotovitvah.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 282,
+    "besedilo": "Strokovna mnenja niso izdelena posamično za vsak objekt posebej.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 283,
+    "besedilo": "Nekatere hiše so imele nekaj centimetrov vode, nekatere nič.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 284,
+    "besedilo": "Večkrat se je tudi omenjalo, da nas morajo seliti, da se rešuje dol vodno.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 285,
+    "besedilo": "Ko smo gradili, smo spoštovali zakonodajo, delale se se tudi študije na 100 in 500 letne vode.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 286,
+    "besedilo": "Država pa bi morala izpolnjevati svoje obveznosti, ki jih nalaga zakon o vodah in druge predpise vezane na urajanje voda.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 287,
+    "besedilo": "Pa do te škode v takšnem obsegu sploh ne bi prišlo.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 288,
+    "besedilo": "Do udora velikih količin vode čez bregove Savinje je prišlo zaradi opuščenih obveznosti strani koncesionarja in ne zaradi intenzivnih poplav teh padevin v zgornjem delu toka.",
+    "stevilo_besed": 26,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 289,
+    "besedilo": "Zaradi teh opustitev je 4. augusta lani poplavni val stežo vseh naplavin, ki jih je Savinja nosila v trga v Bržino in zalil naše domove.",
+    "stevilo_besed": 24,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 290,
+    "besedilo": "Popolnamo je vničil eno samo hišo.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 291,
+    "besedilo": "Voda je maksimum v naši hiši, ki je tukaj zadaj dosegla ob 9 uri, ob 12 uri pa se je že izlila iz hiše in začeli smo s čiščenjem.",
+    "stevilo_besed": 27,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 292,
+    "besedilo": "Po poplavi so se izvedle obsežne intervencije na tem delu struge Savinje, kot so poglobitev, raširitev strugočiščenja nezaraščenjih otokov, utrditev nasipov z ogromnimi skalami in postavitev pregrad, ki upočesnujejo tok vode, kar je bistveno izboljšalo varnost.",
+    "stevilo_besed": 36,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 293,
+    "besedilo": "Zaradi vseh teh ukrepov se sedaj počutimo varne.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 294,
+    "besedilo": "Če bi bili ti izvedeni prej, verjetno sploh ne bi bili poplavljeni.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 295,
+    "besedilo": "Eno vprašanje imam za vas.",
+    "stevilo_besed": 4,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 296,
+    "besedilo": "Javna razgrhnitev za vaše območje bo končana torej v sredo.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 297,
+    "besedilo": "Ali se boste vi pritožili, kaj pa če vas razlastijo, kako naprej, prosim, na kratko.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 298,
+    "besedilo": "Tako je.",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 299,
+    "besedilo": "Rok za pripombe je 7. august in te bodo podane v tem roku.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 300,
+    "besedilo": "Še lepo prejemo sklepa in po upravljeni cenitvi se pričnejo pogovori za nadomestitev nepremičnina in sprejem ponudbe.",
+    "stevilo_besed": 17,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 301,
+    "besedilo": "Če lasnik ne sprejeme ponudbe, je možno razlastitev, kar predstavlja hud poseg v ostalno zavarovano pravico do zasebne lasnine.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 302,
+    "besedilo": "Razlasnitev je zadna možna opcija, ki zame vsebno je nedopustna in nespremljiva.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 303,
+    "besedilo": "Hvala lepa.",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 304,
+    "besedilo": "Najprej en komentar na slišano.",
+    "stevilo_besed": 4,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 305,
+    "besedilo": "Jaz se strinjam z gospod Bera, ki smo moj veliko pogovorov na to temo.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 306,
+    "besedilo": "V tem, da je seveda razlastitev, ta zadnji korak, eventualni, seveda slaba rešitev za vse.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 307,
+    "besedilo": "In zato si mi tako prizadevamo, da z vsemi se pogovorimo in dogovorimo, sklenemo pogodbo.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 308,
+    "besedilo": "To je ena zadeva.",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 309,
+    "besedilo": "Drugo, da bi rekel, da je tu ravno za ta del, bom rekel, za levi brek, stroka zelo dolgo in bom rekel, zelo pedantno delala vse analize, naredila več tih simulacij, različnih.",
+    "stevilo_besed": 32,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 310,
+    "besedilo": "Mi smo tudi ustrajali, da stroka, bom rekel, se tu v teh vprašanjih poenotik, kaj gre za pomembno območe, kaj za veliko območe.",
+    "stevilo_besed": 23,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 311,
+    "besedilo": "In jaz moram reči, da seveda na račun zamika časovnega.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 312,
+    "besedilo": "Smo vendar lepa šli do, bom rekel, strokovnih podlag, na podlagi katerih je potem državno tehnična pisarna izdelala, bom rekel, to skupno strokovno mnenje.",
+    "stevilo_besed": 24,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 313,
+    "besedilo": "In ga je tudi svet za obnovo obravnaval temeljito in seveda se tudi odločil, da podpre takšno rešitev, kot je zdaj seveda razgrnjena.",
+    "stevilo_besed": 23,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 314,
+    "besedilo": "Je pa jasno, razgrnitev je zdaj v teku, kot ste rekli, vključno do srede sedmega so vsi te dokumenti razgrnjeni.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 315,
+    "besedilo": "V tem času so možne predstavitev drugačnih argumentov, predstavitev morda argumentov, ki jih do zdaj niso bili izpostavljani. tudi individualne pripombe in tako naprej.",
+    "stevilo_besed": 24,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 316,
+    "besedilo": "In seveda na vse to bodo dani tudi strokovni odgovori tam, kjer je za seveda strokovno vprašanje.",
+    "stevilo_besed": 17,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 317,
+    "besedilo": "Za to bomo seveda poskrbeli in to bo tudi stroka pripravila.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 318,
+    "besedilo": "Za vsa ostala vprašanja tudi v službi pripravljamo odgovore in bojo, bom rekel, v tem obdobju po razgrnjitvi in seveda pred pripravo predloga sklepa za vlado tudi na vse odgovorjeno.",
+    "stevilo_besed": 30,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 319,
+    "besedilo": "Če bi bili seveda, neko kakšni argumenti, ki jih stroka ni vedela morda, v tem primeru lahko tudi še se kaj pretehta, dodatno pretehta.",
+    "stevilo_besed": 24,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 320,
+    "besedilo": "Ampak jaz res mislim, da je bila tukaj veliko energijo vloženja, veliko znanja in da seveda so te rešitve majo v temelitev in je treba pogledati to območje kot celoto.",
+    "stevilo_besed": 30,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 321,
+    "besedilo": "Zdaj, če pogledava ta celotni seznam, ne, za selitev 85 predlogov ste omaknili, zakaj?",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 322,
+    "besedilo": "To se pravi, seznam še vedno ni dokončen.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 323,
+    "besedilo": "Samo končne številke, kakšne so dozdajte?",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 324,
+    "besedilo": "343 objektov je bilo na tem seznamo evidentiranih objektov, za kateri smo že v začetku povedali, da so evidentirani in da bo potrebna temelita ocena vseh območenj objektov in to je bilo narejeno.",
+    "stevilo_besed": 32,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 325,
+    "besedilo": "In skazalo se je, da je to prav, zaradi tega, ker je vendar le 85 objektov takšnih, da jih ne bo potrebno seliti, jih bo možno zavarovati, tako da ne bojo ogroženje njihova življenja in zdravje.",
+    "stevilo_besed": 35,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 326,
+    "besedilo": "In to je pomembno, ker vendar le govorimo o domovih in govorimo se vede o objektih, ki so namenjeni, torej zabivanje.",
+    "stevilo_besed": 21,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 327,
+    "besedilo": "To niso neki začasni objekti, skratka je pomembno.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 328,
+    "besedilo": "Vse ostalo je zdaj na strokovni ravni raščiščeno.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 329,
+    "besedilo": "12 objektov je samo še v obravnami in potreditvi na svetu za obnovo.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 330,
+    "besedilo": "Vse ostalo je, bodi se v razgarnitvi ali v pripravi sklepov za vlado.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 331,
+    "besedilo": "Če bo prišlo do tožbe, kakor se napovedujejo, kako bo država, kako je država pripravljena na to, kako potem naprej?",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 332,
+    "besedilo": "Lahko samo nakratko.",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 333,
+    "besedilo": "Pri tožbe so seveda del tega procesa.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 334,
+    "besedilo": "Smo v demokratični državi, v pravni državi.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 335,
+    "besedilo": "Napoveduje se tudi državljanska nepokorščina.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 336,
+    "besedilo": "Jaz mislim, da seveda za kje ta zganja razlogov, zato, ker resnično, zelo dosledno spoštujemo vse te procedure, pa ne zaradi formalizma, ampak zato, ker gre za pomembno vprašanje.",
+    "stevilo_besed": 29,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 337,
+    "besedilo": "In tako bo tudi naprej.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 338,
+    "besedilo": "Z naše strani je vse čas, bom rekel, res odprt dialog, ravno zato, da pojasnjujemo, dodatno dajamo informacije, in da zmanjšujemo možnosti za te, bi rekel, pretožbe, ali pa naspratovanje tem strokovnim odločitvam.",
+    "stevilo_besed": 33,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 339,
+    "besedilo": "Za levi brek letuša je bilo veliko diskusije in veliko strokovne, mislim, priprave rešitev različnih in tako naprej.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 340,
+    "besedilo": "Velika večina, ampak res velika večina ljudi na tistem mestu zahteva odstranitev in ne želi in se boji, bom neko rešitev drugačnih.",
+    "stevilo_besed": 22,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 341,
+    "besedilo": "Očitno, del ljudi tudi misli drugače, kar je razumno.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 342,
+    "besedilo": "Zdaj, tam bo moglo priti do nekaj vrste kosenza v tem smislu.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 343,
+    "besedilo": "Ne moraš ti del naselja odstraniti, postiti pa eno ali dve hiši.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 344,
+    "besedilo": "Potem to nismo nič dosegli.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 345,
+    "besedilo": "Praktično moramo to narediti tako, da je za njih dobro.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 346,
+    "besedilo": "Jaz mislim, da bo ta čas razgranitve tudi priložen za pogovor med njimi in tudi za stroko, da bi prišli, upam, da skupne rešitve.",
+    "stevilo_besed": 24,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 347,
+    "besedilo": "Hvala za zdaj.",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 348,
+    "besedilo": "V unedlevanju odaje se nam bo v studiju pridružil tudi hidrolog Rok Fazarinc, ki je prav tako član sveta za obnovo.",
+    "stevilo_besed": 21,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 349,
+    "besedilo": "Čez nekaj minut, torej, tudi okrepih za varnajšo prihodnost.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 350,
+    "besedilo": "Pripravljeni so torej končni programi za petletno obnovo, zato bo namenjenih nekaj več kot 2,3 milijardi evrov.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 351,
+    "besedilo": "V studiju se nam je pridružil gospod Rok Fazarinc, hidrolog in član sveta za obnovo.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 352,
+    "besedilo": "Lepo pozdravljeni.",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 353,
+    "besedilo": "Dobro večer.",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 354,
+    "besedilo": "Ja, torej, ali veliko je upozoril, da proti poplavni ukrepi ne potekajo vedno sonaravno.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 355,
+    "besedilo": "Je res rešitev v betonu?",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 356,
+    "besedilo": "No, zaenkrat se mi zdi, da ti ukrepi, ki so bili dozaj izvedeni, so saj na porečjih Savinje, pa kamenške bistrce, pa recimo sore, so relativno mehki, ne, recimo so, pa so naravni.",
+    "stevilo_besed": 33,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 357,
+    "besedilo": "Zdaj, v bistvu v naslednji fazi, ko se bo začele izvajati sanacije, takrati bo to nujno poštevati, ne, so naravno, to se pravi ta na naravite mleče rešitve, ne, ampak to so stvari, ki jih poznamo že recimo 30-40 let.",
+    "stevilo_besed": 39,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 358,
+    "besedilo": "Ne, recimo, da se pač uporabljajo namest betona ali pa namest velike iskali, da se uporabljajo recimo biotehnične ureditev, to se pravi vegetacija, potaknici, popleti in podobne zgodbe.",
+    "stevilo_besed": 28,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 359,
+    "besedilo": "Ampak tle je treba vse en ključen razumeti, da pač ti ureditve, ki bodo nadrejene, morajo oklubovati izredno velikim silam.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 360,
+    "besedilo": "Ne, to se pravi napetosim silam in dinamični, dinamični sili vode, eroziji in zato je pač stroka, maz, ve, dokoliko lahko zdrži recimo travna ruša, dokot grmov je, dokot drev je, ne, kje pa moramo uglediti neke bolj masivne.",
+    "stevilo_besed": 39,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 361,
+    "besedilo": "Slišati se potreba, ne.",
+    "stevilo_besed": 4,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 362,
+    "besedilo": "Bolj odporne materijale.",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 363,
+    "besedilo": "Ne, ampak da se pa z neko kombinacijo se podariti, imamo relativno lepo urejati stvari, ne, to je to dokaz.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 364,
+    "besedilo": "Kaj so nas naučili te poplave?",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 365,
+    "besedilo": "Kaj so nas naučili te poplave, da pač v bistvu, nažalost, smo dozaj vedno gledali za nazaj, ne, tudi družba, tudi v tem, teh 30 letih predelkih, se je vedno gledali za nazaj, pa v bistvu je bila skrb za vode, v bistvu voda je bila zelo zanemarjena.",
+    "stevilo_besed": 47,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 366,
+    "besedilo": "No, zdaj ta...",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 367,
+    "besedilo": "Čisto nakratko še, gospod Šefic, gospod minister, kaj so nas naučili te poplave?",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 368,
+    "besedilo": "No, naučili so nas predvsem to, da moramo delati skupaj.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 369,
+    "besedilo": "Tam, kjer delamo skupaj, na vseh tistih podočjih so dobri rezultati.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 370,
+    "besedilo": "In jaz sem, ko sem prišel na to funkcijo, ko sem imenovan, sem posebej izpostavil, če bomo delali skupaj, za skupne cilje, če jih bomo skupaj rešivali, a potem ni bojazni, da bomo tudi to sanacijo zelo dobro in v postavljenih rokih končali.",
+    "stevilo_besed": 43,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 371,
+    "besedilo": "Tako da pozivam k temu.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 372,
+    "besedilo": "Jaz mislim, da je ključno spoznanje vseh nas, da podnebne spremembe niso nekje daleč, ampak so tukaj.",
+    "stevilo_besed": 17,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 373,
+    "besedilo": "Danes so take spremembe, ki smo jih imeli lani, morda lahko že v roku desetih let ali nekje let naprej.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 374,
+    "besedilo": "In če bomo to razumeli, potem bomo tudi znali delati rešitve na vodotokih, kot je potrebno, pa tudi bojo spoštljivo z vodo delati.",
+    "stevilo_besed": 23,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 375,
+    "besedilo": "Pa še nekaj, tudi preventivnega dela na samih, ki živijo v vodi, je potrebno drugačno.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 376,
+    "besedilo": "In ta varnost bo za vse nas potrebna.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 377,
+    "besedilo": "Čaka nas torej zelo dolgo in naporno petletno obdobje obnove.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 378,
+    "besedilo": "Poplave 2023 pa so se nam zavedno vtisnili v spomin, kot v pomin narave.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 379,
+    "besedilo": "Pred letom dni je Slovenija doživela najhujšo naravno nasrečo do zdaj.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 380,
+    "besedilo": "Ob tem smo spoznali, da je solidarnost v naši državi srčna in velika.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 381,
+    "besedilo": "Hvala za vašo pozornost.",
+    "stevilo_besed": 4,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 382,
+    "besedilo": "Lep večer še naprej.",
+    "stevilo_besed": 4,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 383,
+    "besedilo": "Na svidenje.",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  }
+]

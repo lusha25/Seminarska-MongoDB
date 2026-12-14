@@ -1,0 +1,116 @@
+[
+  {
+    "_id": {
+      "$oid": "6b1f29bda5a349f85e9a5c3e"
+    },
+    "video_id": "v01",
+    "naslov": "Poplave Medvode 2023 (izredna oddaja)",
+    "datum": "2023-08-05",
+    "vrsta": "poročilo",
+    "vir": "Televizija Medvode",
+    "povezava": "https://www.youtube.com/watch?v=-fdU5SZtj4A",
+    "opis": "Izredna oddaja o najhujši poplavi v občini Medvode.",
+    "kljucne_besede": [
+      "gasilski",
+      "enota",
+      "medvoda",
+      "pomagati",
+      "društvo",
+      "štab",
+      "vrata",
+      "gasilec",
+      "ločnica",
+      "oprema"
+    ],
+    "teme": [
+      "poplave",
+      "reševanje in civilna zaščita"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1f29bda5a349f85e9a5c3f"
+    },
+    "video_id": "v02",
+    "naslov": "Leto dni po poplavah, informativna oddaja",
+    "datum": "2024-08-05",
+    "vrsta": "poročilo",
+    "vir": "RTV Slovenija",
+    "povezava": "https://365.rtvslo.si/arhiv/tv-informativni/175064096",
+    "opis": "Kaj je bilo v letu dni narejenega in kako poteka sanacija.",
+    "kljucne_besede": [
+      "projekt",
+      "obnova",
+      "strokoven",
+      "vprašanje",
+      "program",
+      "savinja",
+      "koroško",
+      "milijarda",
+      "narejen",
+      "rok"
+    ],
+    "teme": [
+      "poplave",
+      "obnova po poplavah"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1f29bda5a349f85e9a5c40"
+    },
+    "video_id": "v03",
+    "naslov": "Za stopinjo preveč",
+    "datum": "2024-08-22",
+    "vrsta": "dokumentarni film",
+    "vir": "RTV Slovenija",
+    "povezava": "https://365.rtvslo.si/arhiv/dokumentarni-filmi-in-oddaje-izobrazevalni-program/174586246",
+    "opis": "Podnebne spremembe in nenadni vremenski pojavi v Sloveniji.",
+    "kljucne_besede": [
+      "kraški",
+      "polje",
+      "suša",
+      "planinski",
+      "sneg",
+      "scenarij",
+      "snežen",
+      "beležiti",
+      "ledenik",
+      "pojav"
+    ],
+    "teme": [
+      "podnebne spremembe",
+      "suša",
+      "poplave"
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "6b1f29bda5a349f85e9a5c41"
+    },
+    "video_id": "v04",
+    "naslov": "Dva vodika, en kisik",
+    "datum": "2022-09-09",
+    "vrsta": "dokumentarni film",
+    "vir": "RTV Slovenija",
+    "povezava": "https://365.rtvslo.si/arhiv/dokumentarni-filmi-in-oddaje-izobrazevalni-program/174476808",
+    "opis": "Voda kot življenjski prostor in vir: onesnaževanje, jamske živali in rimski vodovod.",
+    "kljucne_besede": [
+      "okolje",
+      "snov",
+      "organizem",
+      "ribica",
+      "jamski",
+      "vplivati",
+      "ljubljanica",
+      "mutilec",
+      "ustava",
+      "vodovod"
+    ],
+    "teme": [
+      "voda",
+      "onesnaževanje okolja",
+      "jamsko življenje"
+    ]
+  }
+]
