@@ -24,12 +24,12 @@ Seminarska naloga. Iz govora štirih videoposnetkov o vodi, vremenu in poplavah 
 |----------|---------|
 | `Seminarska_MongoDB_GitHub.docx` | poročilo z rezultati |
 | `prepisi/` | prepisi (SRT, TXT, CSV) |
-| `lematizacija.py` | lematizacija prepisov |
-| `uvozi.py`, `izvozi.py` | uvoz v bazo in izvoz iz nje |
-| `poizvedbe.mongodb.js` | poizvedbe in cevovodi |
-| `rezultati.mongodb.js` | izpis vseh rezultatov |
-| `besede_*.json`, `stavki_*.json` | besede in stavki za uvoz |
-| `videoposnetki.json`, `analize.json` | izvoz zbirk |
+| `skripte/lematizacija.py` | lematizacija prepisov |
+| `skripte/uvozi.py`, `skripte/izvozi.py` | uvoz v bazo in izvoz iz nje |
+| `poizvedbe/poizvedbe.mongodb.js` | poizvedbe in cevovodi |
+| `poizvedbe/rezultati.mongodb.js` | izpis vseh rezultatov |
+| `podatki/besede_*.json`, `podatki/stavki_*.json` | besede in stavki za uvoz |
+| `izvoz/videoposnetki.json`, `izvoz/analize.json` | izvoz zbirk |
 
 ## Glavne ugotovitve
 
